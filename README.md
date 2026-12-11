@@ -2,9 +2,9 @@
 
 # Ali AL-RIKABI
 
-### Blue-team security, built in the open
+### Cybersecurity student · Blue-team / SOC
 
-Cybersecurity MSc in Bucharest, turning labs, logs and alerts into skills I can **show** — not just claim.
+Master's student in cybersecurity in Bucharest, focused on the defensive side of security.
 
 <br>
 
@@ -20,13 +20,11 @@ Cybersecurity MSc in Bucharest, turning labs, logs and alerts into skills I can 
 
 ## About
 
-I'm a defender at heart. My work lives on the blue team: watching systems, reading what the logs are *actually* saying, and catching the one event that matters in a flood of noise.
+I'm a Master's student in cybersecurity in Bucharest, focused on the defensive side: Security Operations (SOC), SIEM and log analysis, and threat detection.
 
-I learn by building the real thing, not by watching it. I stand up the SIEM, connect the agents, break it, fix it, then write down exactly how — so the thinking is visible, not just the result. Every lab I finish becomes a public project with my name on it.
+I like to learn by doing — setting the tools up, running them on real systems, and writing down how they work and the problems I run into along the way. I share these labs here as I go.
 
-Right now I'm sharpening the full **SOC Tier 1** workflow and exploring how AI can help flag phishing and adversarial prompts before a human ever sees them.
-
-> I'd rather know *how* I found the answer than just have it.
+Right now I'm working through the **SOC Level 1** path, and starting to look into how AI can help detect phishing and suspicious prompts.
 
 ---
 
@@ -59,11 +57,11 @@ Right now I'm sharpening the full **SOC Tier 1** workflow and exploring how AI c
 
 ## Featured work
 
-| Project | What it proves |
+| Project | Summary |
 |:--|:--|
-| **[wazuh-siem-lab](https://github.com/Ali-1a/wazuh-siem-lab)** | I can deploy a full SIEM from scratch — Wazuh indexer/manager/dashboard with Windows & Linux agents — read the telemetry (MITRE ATT&CK, PCI DSS, CIS hardening), and troubleshoot the failures that happen on the way. |
-| **[soc-lab](https://github.com/Ali-1a/soc-lab)** | How I actually triage: real investigations, incident reports and study notes from the SOC Level 1 path, written in my own words. |
-| **[ioc-triage](https://github.com/Ali-1a/ioc-triage)** | I build my own tools — extracts, defangs and ranks indicators of compromise by the Pyramid of Pain. Browser page + Python CLI, tested on real CISA data. |
+| **[wazuh-siem-lab](https://github.com/Ali-1a/wazuh-siem-lab)** | A full Wazuh SIEM deployment with Windows and Linux agents, including endpoint analysis (MITRE ATT&CK, PCI DSS, CIS hardening) and the issues I ran into while setting it up. |
+| **[soc-lab](https://github.com/Ali-1a/soc-lab)** | SOC Tier 1 investigations, incident reports and study notes from the TryHackMe SOC Level 1 path. |
+| **[ioc-triage](https://github.com/Ali-1a/ioc-triage)** | A small tool to extract, defang and rank indicators of compromise by the Pyramid of Pain — browser page and Python CLI. |
 
 ---
 
