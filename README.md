@@ -77,11 +77,6 @@ Right now I'm sharpening the full **SOC Tier 1** workflow and exploring how AI c
 
 <div align="center">
 
-![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ali-1a&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-1a&layout=compact&hide_border=true&theme=tokyonight)
-
-<br>
-
-*Education: MSc Cybersecurity · Politehnica University of Bucharest  ·  BSc Computer Techniques Engineering (Communications & Networks)*
+*Education — MSc Cybersecurity, Politehnica University of Bucharest  ·  BSc Computer Techniques Engineering (Communications & Networks)*
 
 </div>
